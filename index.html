@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MANÁ RUTA 90 - Canciones</title>
+
+    <link rel="stylesheet" href="estilos.css">
+    <link href="https://fonts.googleapis.com/css2?family=Dongle:wght@400;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <header>
+        <img src="imagenes/LOGO_Mana_Ruta_90.png" alt="Logo MANÁ RUTA 90" class="logo">
+        <h1>MANÁ RUTA 90</h1>
+    </header>
+
+    <main>
+
+        <input type="text" placeholder="Buscar canción..." id="buscador">
+
+        <br><br>
+
+        <button id="btnLista">➕ Crear lista</button>
+
+        <h2>CANCIONES:</h2>
+
+        <div id="lista-canciones"></div>
+
+        <!-- VISOR DE CANCIÓN -->
+        <div id="visor-cancion" style="display:none;">
+
+            <button id="btnVolver">← Volver</button>
+
+            <h2 id="titulo-cancion"></h2>
+
+            <div id="contenido-cancion" class="cancion"></div>
+
+        </div>
+
+        <!-- PANTALLA DE LISTAS -->
+        <div id="pantalla-lista" style="display:none;">
+
+            <button id="btnVolverInicio">← Volver al inicio</button>
+
+            <h2>MI LISTA</h2>
+
+           <input
+            type="text"
+            id="buscarLista"
+            placeholder="Buscar canción..."
+>
+
+            <div id="resultadosBusqueda"></div>
+
+            <br>
+
+            <button id="btnAgregarCancion">
+            Agregar
+           </button>
+
+            <br><br>
+
+            <div id="lista-personal"></div>
+
+            <br>
+
+            <button id="btnEliminarLista">
+                Eliminar lista
+            </button>
+
+        </div>
+
+    </main>
+
+    <script src="app.js"></script>
+    <script src="buscador.js"></script>
+    <script src="listas.js"></script>
+    <script src="transponer.js"></script>
+
+</body>
+</html>
